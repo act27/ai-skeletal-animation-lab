@@ -1,0 +1,199 @@
+{
+  "scope": "单个人物，30 Hz。左右手各自检测，逐帧合计无公共顶点且绑定时未相交的三角形对。边长比以绑定姿势为基准。未测试手与外物、身体或另一只手之间的相交。",
+  "region": {
+    "L": {
+      "vertices": 821,
+      "triangles": 1615,
+      "ignored": 0
+    },
+    "R": {
+      "vertices": 792,
+      "triangles": 1559,
+      "ignored": 0
+    }
+  },
+  "poseChecks": 1544,
+  "nubs": 13,
+  "weightedNubs": 0,
+  "totals": {
+    "digits": {
+      "frames": 230,
+      "framesWithOverlap": 230,
+      "peakPairs": 736,
+      "maxEdgeRatio": 3.6319,
+      "peakOfPerHandEdgeP99": 2.4887
+    },
+    "flex45": {
+      "frames": 230,
+      "framesWithOverlap": 0,
+      "peakPairs": 0,
+      "maxEdgeRatio": 2.0269,
+      "peakOfPerHandEdgeP99": 1.5852
+    },
+    "flex50": {
+      "frames": 230,
+      "framesWithOverlap": 0,
+      "peakPairs": 0,
+      "maxEdgeRatio": 2.1373,
+      "peakOfPerHandEdgeP99": 1.6436
+    }
+  },
+  "perClip": {
+    "f_walk_neutral": {
+      "maxFingerChangeDeg": 10.193,
+      "variants": {
+        "digits": {
+          "frames": 38,
+          "framesWithOverlap": 38,
+          "peakPairs": 37,
+          "maxEdgeRatio": 2.5816,
+          "peakOfPerHandEdgeP99": 1.5951
+        },
+        "flex45": {
+          "frames": 38,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.3703,
+          "peakOfPerHandEdgeP99": 1.1875
+        },
+        "flex50": {
+          "frames": 38,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.3703,
+          "peakOfPerHandEdgeP99": 1.1956
+        }
+      }
+    },
+    "f_run_neutral": {
+      "maxFingerChangeDeg": 0,
+      "variants": {
+        "digits": {
+          "frames": 26,
+          "framesWithOverlap": 26,
+          "peakPairs": 477,
+          "maxEdgeRatio": 3.5705,
+          "peakOfPerHandEdgeP99": 2.4887
+        },
+        "flex45": {
+          "frames": 26,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.9446,
+          "peakOfPerHandEdgeP99": 1.5707
+        },
+        "flex50": {
+          "frames": 26,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.0366,
+          "peakOfPerHandEdgeP99": 1.6292
+        }
+      }
+    },
+    "f_run_fast_01": {
+      "maxFingerChangeDeg": 0,
+      "variants": {
+        "digits": {
+          "frames": 22,
+          "framesWithOverlap": 22,
+          "peakPairs": 736,
+          "maxEdgeRatio": 3.6319,
+          "peakOfPerHandEdgeP99": 2.4292
+        },
+        "flex45": {
+          "frames": 22,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.0269,
+          "peakOfPerHandEdgeP99": 1.5852
+        },
+        "flex50": {
+          "frames": 22,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.1373,
+          "peakOfPerHandEdgeP99": 1.6436
+        }
+      }
+    },
+    "f_walk_to_run": {
+      "maxFingerChangeDeg": 134.322,
+      "variants": {
+        "digits": {
+          "frames": 60,
+          "framesWithOverlap": 60,
+          "peakPairs": 477,
+          "maxEdgeRatio": 3.5705,
+          "peakOfPerHandEdgeP99": 2.4886
+        },
+        "flex45": {
+          "frames": 60,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.9446,
+          "peakOfPerHandEdgeP99": 1.5707
+        },
+        "flex50": {
+          "frames": 60,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.0366,
+          "peakOfPerHandEdgeP99": 1.6291
+        }
+      }
+    },
+    "f_run_stop": {
+      "maxFingerChangeDeg": 155.579,
+      "variants": {
+        "digits": {
+          "frames": 51,
+          "framesWithOverlap": 51,
+          "peakPairs": 477,
+          "maxEdgeRatio": 3.5705,
+          "peakOfPerHandEdgeP99": 2.4887
+        },
+        "flex45": {
+          "frames": 51,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.9445,
+          "peakOfPerHandEdgeP99": 1.5707
+        },
+        "flex50": {
+          "frames": 51,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.0366,
+          "peakOfPerHandEdgeP99": 1.6291
+        }
+      }
+    },
+    "f_run_start": {
+      "maxFingerChangeDeg": 139.884,
+      "variants": {
+        "digits": {
+          "frames": 33,
+          "framesWithOverlap": 33,
+          "peakPairs": 477,
+          "maxEdgeRatio": 3.5704,
+          "peakOfPerHandEdgeP99": 2.4887
+        },
+        "flex45": {
+          "frames": 33,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 1.9445,
+          "peakOfPerHandEdgeP99": 1.5707
+        },
+        "flex50": {
+          "frames": 33,
+          "framesWithOverlap": 0,
+          "peakPairs": 0,
+          "maxEdgeRatio": 2.0366,
+          "peakOfPerHandEdgeP99": 1.6291
+        }
+      }
+    }
+  }
+}

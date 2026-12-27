@@ -1,0 +1,277 @@
+{
+  "author": {
+    "author": "Open Motion Project, ACCAD / The Ohio State University",
+    "origin": "https://accad.osu.edu/research/motion-lab/mocap-system-and-data",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Body and joint frame calibration, skeletal retargeting, contact estimation, resampling, ankle and root offsets, inverse kinematics. No endorsement implied."
+  },
+  "model": {
+    "author": "Grab3D",
+    "url": "https://grab3d.com/models/characters/man-in-t-shirt/",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalSHA256": "fd28741177f5dda9942aa444b3035d11d07d80f7b70044445ececb1586d98d5f",
+    "changes": "Normalized weights, shoe and shin reassignment, MikkTSpace tangents, mesh reparenting. Original walk/run retained."
+  },
+  "reference": "https://github.com/orangeduck/Motion-Matching/tree/57b7250e0d34a4e456a34d47e24c2f05fdcc711e",
+  "schema": 1,
+  "frequency": 60,
+  "modelHash": "a894d69eee723dd8b0e6e513c3af57f97350d13b8288a46a12598b2fe8654c32",
+  "n": 14334,
+  "ranges": [
+    {
+      "label": "m-B1-A",
+      "start": 0,
+      "end": 571,
+      "seconds": 9.5
+    },
+    {
+      "label": "m-B3-A",
+      "start": 571,
+      "end": 936,
+      "seconds": 6.066666666666666
+    },
+    {
+      "label": "m-C02-A",
+      "start": 936,
+      "end": 1133,
+      "seconds": 3.2666666666666666
+    },
+    {
+      "label": "m-C03-A",
+      "start": 1133,
+      "end": 1224,
+      "seconds": 1.5
+    },
+    {
+      "label": "m-C04-A",
+      "start": 1224,
+      "end": 1465,
+      "seconds": 4
+    },
+    {
+      "label": "m-C05-A",
+      "start": 1465,
+      "end": 1626,
+      "seconds": 2.6666666666666665
+    },
+    {
+      "label": "m-B2-A",
+      "start": 1626,
+      "end": 2079,
+      "seconds": 7.533333333333333
+    },
+    {
+      "label": "m-B9-A",
+      "start": 2079,
+      "end": 2594,
+      "seconds": 8.566666666666666
+    },
+    {
+      "label": "m-C01-A",
+      "start": 2594,
+      "end": 2805,
+      "seconds": 3.5
+    },
+    {
+      "label": "m-C11-A",
+      "start": 2805,
+      "end": 2938,
+      "seconds": 2.2
+    },
+    {
+      "label": "m-A1-A",
+      "start": 2938,
+      "end": 3311,
+      "seconds": 6.2
+    },
+    {
+      "label": "m-B10-A",
+      "start": 3311,
+      "end": 3756,
+      "seconds": 7.4
+    },
+    {
+      "label": "m-B11-A",
+      "start": 3756,
+      "end": 4217,
+      "seconds": 7.666666666666667
+    },
+    {
+      "label": "m-B12-A",
+      "start": 4217,
+      "end": 4758,
+      "seconds": 9
+    },
+    {
+      "label": "m-B13-A",
+      "start": 4758,
+      "end": 5227,
+      "seconds": 7.8
+    },
+    {
+      "label": "m-B14-A",
+      "start": 5227,
+      "end": 5668,
+      "seconds": 7.333333333333333
+    },
+    {
+      "label": "m-B15-A",
+      "start": 5668,
+      "end": 6279,
+      "seconds": 10.166666666666666
+    },
+    {
+      "label": "m-B16-A",
+      "start": 6279,
+      "end": 6908,
+      "seconds": 10.466666666666667
+    },
+    {
+      "label": "m-B22-A",
+      "start": 6908,
+      "end": 7187,
+      "seconds": 4.633333333333334
+    },
+    {
+      "label": "m-B23-A",
+      "start": 7187,
+      "end": 7402,
+      "seconds": 3.566666666666667
+    },
+    {
+      "label": "m-B24-A",
+      "start": 7402,
+      "end": 7913,
+      "seconds": 8.5
+    },
+    {
+      "label": "m-B25-A",
+      "start": 7913,
+      "end": 8434,
+      "seconds": 8.666666666666666
+    },
+    {
+      "label": "m-B4-A",
+      "start": 8434,
+      "end": 9147,
+      "seconds": 11.866666666666667
+    },
+    {
+      "label": "m-B5-A",
+      "start": 9147,
+      "end": 9630,
+      "seconds": 8.033333333333333
+    },
+    {
+      "label": "m-B6-A",
+      "start": 9630,
+      "end": 10131,
+      "seconds": 8.333333333333334
+    },
+    {
+      "label": "m-B7-A",
+      "start": 10131,
+      "end": 10606,
+      "seconds": 7.9
+    },
+    {
+      "label": "m-B8-A",
+      "start": 10606,
+      "end": 11373,
+      "seconds": 12.766666666666667
+    },
+    {
+      "label": "m-C06-A",
+      "start": 11373,
+      "end": 11794,
+      "seconds": 7
+    },
+    {
+      "label": "m-C07-A",
+      "start": 11794,
+      "end": 11945,
+      "seconds": 2.5
+    },
+    {
+      "label": "m-C08-A",
+      "start": 11945,
+      "end": 12276,
+      "seconds": 5.5
+    },
+    {
+      "label": "m-C09-A",
+      "start": 12276,
+      "end": 12387,
+      "seconds": 1.8333333333333333
+    },
+    {
+      "label": "m-C10-A",
+      "start": 12387,
+      "end": 12676,
+      "seconds": 4.8
+    },
+    {
+      "label": "m-C12-A",
+      "start": 12676,
+      "end": 12799,
+      "seconds": 2.033333333333333
+    },
+    {
+      "label": "m-C13-A",
+      "start": 12799,
+      "end": 12948,
+      "seconds": 2.466666666666667
+    },
+    {
+      "label": "m-C14-A",
+      "start": 12948,
+      "end": 13087,
+      "seconds": 2.3
+    },
+    {
+      "label": "m-C15-A",
+      "start": 13087,
+      "end": 13190,
+      "seconds": 1.7
+    },
+    {
+      "label": "m-C16-A",
+      "start": 13190,
+      "end": 13333,
+      "seconds": 2.3666666666666667
+    },
+    {
+      "label": "m-C17-A",
+      "start": 13333,
+      "end": 13534,
+      "seconds": 3.3333333333333335
+    },
+    {
+      "label": "m-C24-A",
+      "start": 13534,
+      "end": 13713,
+      "seconds": 2.966666666666667
+    },
+    {
+      "label": "m-C25-A",
+      "start": 13713,
+      "end": 13912,
+      "seconds": 3.3
+    },
+    {
+      "label": "m-C26-A",
+      "start": 13912,
+      "end": 14163,
+      "seconds": 4.166666666666667
+    },
+    {
+      "label": "m-C27-A",
+      "start": 14163,
+      "end": 14334,
+      "seconds": 2.8333333333333335
+    }
+  ],
+  "layout": "Original database_save_matching_features output + n×4 float32 [root X,Z,yaw,speed] + n uint8 flags. All little endian, SI, radians. Ranges are half open."
+}

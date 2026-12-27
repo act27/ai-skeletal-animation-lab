@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>回声 · 近身训练场</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/deck.css"></head>
+<body>
+<canvas id="viewport" tabindex="0" aria-label="三维近身训练场，按住拖动可环视"></canvas>
+<main id="hud">
+<header><h1><mark>///</mark> 回声训练场</h1><nav><a href="/">动作对照</a><a href="motion.html">真人动作</a><b>训练场</b><a href="traverse.html">越障场</a></nav>
+<div class="tools">
+<select id="opponent" aria-label="对手"><option value="固定">固定靶</option><option value="移动">移动靶</option><option value="对练">对练模式</option></select>
+<select id="camera" aria-label="镜头"><option>环绕</option><option>侧面</option><option>斜前</option><option>跟拍</option><option>俯视</option></select>
+<button id="guide">诊断</button><button id="effects">特效开</button>
+</div></header>
+<div class="stats">
+<div class="stat"><span class="sub" id="nameplate">陆澈　/　01</span><div id="cue">架势</div><div id="phase">等待输入</div><span class="extra muted" id="history"></span></div>
+<div class="stat" style="text-align:right"><span class="sub">连续命中</span><strong class="num" id="count">0</strong><div id="score">伤害 0</div><small id="record"></small></div>
+</div>
+<div id="toast" role="status"></div><pre id="debug" hidden></pre>
+<div class="spacer"></div>
+<section class="controls">
+<div class="buttons" id="moves">
+<button data-id="light"><kbd>J</kbd>连拳</button><button data-id="kick"><kbd>K</kbd>横扫</button>
+<button data-id="flash"><kbd>L</kbd>穿风掌</button><button data-id="rise"><kbd>U</kbd>升空膝击</button><button data-id="burst"><kbd>I</kbd>震地波</button>
+<button data-id="slip"><kbd>空格</kbd>侧闪</button><button data-id="block"><kbd>⇧</kbd>格挡</button>
+</div><span class="hint">WASD 走位　拖动环视　滚轮缩放</span>
+</section>
+<footer>
+<div class="row"><select id="routine" aria-label="预设连招"><option>三段压制</option><option>截断反击</option><option>腾跃震地</option></select>
+<button id="demo" class="primary">演练</button><button id="replay">重放输入</button><button id="reset">复位</button></div>
+<div class="row"><small id="time">0.00 s</small><button id="pause">暂停</button><button id="step">+1 帧</button>
+<select id="speed" aria-label="时间倍率"><option value="1">原速</option><option value=".5">半速</option><option value=".25">¼ 速</option><option value=".1">⅒ 速</option></select></div>
+</footer>
+</main><div id="loading">正在准备训练场</div>
+<script type="module" src="/dist/arena.js"></script>
+</body></html>

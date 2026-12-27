@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>步态研究室 · 连续动作</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="live.css">
+</head>
+<body>
+<header>
+ <h1><svg width="31" height="27" viewBox="0 0 31 27" fill="none" aria-hidden="true"><path d="M2 24 13 4l4 7-7 13m6 0 5-9 6 9" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg>步态研究室</h1>
+ <nav><a href="./">动作对照</a><a href="motion.html">真人动作</a><strong>连续动作</strong><a href="arena.html">训练场</a><a href="traverse.html">越障场</a></nav>
+ <div class="files"><button id="read">导入</button><button id="save">保存记录 ↓</button><input id="file" type="file" accept="application/json,.json" hidden></div>
+</header>
+<main>
+ <aside>
+  <div class="library-head"><h2>中文编排</h2><span>60 帧 / 秒</span></div>
+  <label class="prescript" for="presets">选择一组动作</label>
+  <select id="presets" aria-label="选择动作预设"></select>
+  <textarea id="words" aria-label="用中文编排动作" placeholder="走两秒，起跑，左转，急停" spellcheck="false"></textarea>
+  <button id="run">从头运行</button>
+  <p class="hintline" id="hint">动作用逗号隔开。切换版本会停在同一帧。</p>
+  <p role="alert" id="error" hidden></p>
+  <div class="library-head controls"><h2>随时接管</h2><span>点击或按键</span></div>
+  <div id="keys" role="group" aria-label="手动打断"></div>
+  <p class="hintline">接管后取消后续指令。回退后再按动作键，可从这一帧改走另一条路线。</p>
+  <div class="source">动捕来自 <a href="https://accad.osu.edu/research/motion-lab/mocap-system-and-data" rel="noreferrer" target="_blank">ACCAD</a> · The Ohio State University<br>Open Motion Project · <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer" target="_blank">CC BY 3.0</a><br>灰衫来自 <a href="https://grab3d.com/models/characters/man-in-t-shirt/" rel="noreferrer" target="_blank">Grab3D</a> · CC0　已重定向与修正</div>
+ </aside>
+ <article>
+  <div class="stage" id="stage">
+   <canvas id="view" aria-label="三维动作，拖动转镜头，滚轮缩放"></canvas>
+   <div class="caption"><div class="take" id="take">正在读取真人动捕</div><h2 id="title"></h2><p id="clip"></p></div>
+   <div class="views" id="views" aria-label="观察视角"></div>
+   <canvas id="map" width="330" height="330" role="img" aria-label="最近的俯视路径和当前朝向"></canvas>
+   <div class="legend"><span id="status"></span><span id="speed"></span></div>
+   <div class="overlays"><button id="track" aria-pressed="true">轨迹</button><button id="skel" aria-pressed="false">骨架</button><button id="reset" title="恢复机位和缩放">复位</button></div>
+   <div id="loading">正在读取本地动作库…</div>
+  </div>
+  <section aria-label="输入与实际切入">
+   <div class="toolbar">
+    <div class="transport"><button id="start" title="从头回看已执行输入" aria-label="回到开始">↶</button><button id="previous" title="后退一帧（←）" aria-label="上一帧">|◀</button><button id="play" aria-label="播放或暂停" title="播放或暂停（空格）">▶</button><button id="next" title="前进一帧（→）" aria-label="下一帧">▶|</button></div>
+    <output id="time"></output>
+    <select id="rate" aria-label="播放速度"><option value=".1">0.1 倍</option><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value=".75">0.75 倍</option><option value="1" selected>原速</option><option value="1.5">1.5 倍</option></select>
+    <select id="profile" aria-label="切换控制器并停在同一帧" title="切换版本，暂停在同一帧"><option value="07" selected>07 承重</option><option value="06">06 原版</option></select>
+    <span class="detail" id="counter"></span>
+   </div>
+   <div class="lanes">
+    <div class="labels"><span>指令</span><span>切入</span></div>
+    <div class="ruler">
+     <canvas id="contacts"></canvas>
+     <input type="range" min="0" max="100" step="1" value="0" id="slider" aria-label="逐帧查看">
+    </div>
+   </div>
+   <div class="hint"><span id="detail"></span><span>拖动转镜头　滚轮缩放　空格暂停　← → 逐帧</span></div>
+  </section>
+ </article>
+</main>
+<script type="module" src="dist/live.js"></script>
+</body></html>

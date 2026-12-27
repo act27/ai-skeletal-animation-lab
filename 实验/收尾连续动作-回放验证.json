@@ -1,0 +1,148 @@
+{
+  "programs": [
+    {
+      "title": "转弯未完急停",
+      "total": 873,
+      "cuts": 11
+    },
+    {
+      "title": "跑动接下蹲",
+      "total": 582,
+      "cuts": 6
+    },
+    {
+      "title": "连续折返",
+      "total": 519,
+      "cuts": 5
+    },
+    {
+      "title": "侧步与后撤",
+      "total": 681,
+      "cuts": 5
+    },
+    {
+      "title": "连续改指令",
+      "total": 351,
+      "cuts": 10
+    }
+  ],
+  "screens": [
+    {
+      "suffix": "首屏",
+      "width": 1440,
+      "client": 1440,
+      "height": 850,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 1104
+    },
+    {
+      "suffix": "下蹲",
+      "width": 1440,
+      "client": 1440,
+      "height": 850,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 1104
+    },
+    {
+      "suffix": "改写",
+      "width": 1440,
+      "client": 1440,
+      "height": 850,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 1104
+    },
+    {
+      "suffix": "制动",
+      "width": 1440,
+      "client": 1440,
+      "height": 850,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 1104
+    },
+    {
+      "suffix": "窄屏",
+      "width": 390,
+      "client": 390,
+      "height": 844,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 374
+    },
+    {
+      "suffix": "小窗",
+      "width": 1024,
+      "client": 1024,
+      "height": 705,
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "view": 742
+    }
+  ],
+  "checks": 85,
+  "worst": 0,
+  "replayed": [
+    {
+      "frame": 0,
+      "cmd": "stop"
+    },
+    {
+      "frame": 30,
+      "cmd": "walk"
+    },
+    {
+      "frame": 168,
+      "cmd": "run"
+    },
+    {
+      "frame": 282,
+      "cmd": "left"
+    },
+    {
+      "frame": 324,
+      "cmd": "stop"
+    },
+    {
+      "frame": 420,
+      "cmd": "walk"
+    },
+    {
+      "frame": 480,
+      "cmd": "run"
+    },
+    {
+      "frame": 534,
+      "cmd": "run"
+    },
+    {
+      "frame": 600,
+      "cmd": "left"
+    },
+    {
+      "frame": 644,
+      "cmd": "stop"
+    }
+  ],
+  "lastFrame": 23
+}

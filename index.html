@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>动作实验室 · 对照台</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--accent:#7df1ce;--ink:#e0edf0;--muted:#9eacb9}
+body{background:#0c1116;color:var(--ink);font:15px system-ui;margin:auto;padding:0 3vw 3vh;max-width:1600px}
+a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
+header,section,footer,form,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:14px 0}
+header{border-bottom:1px solid #29323e;justify-content:space-between;margin-top:0}h1{margin:0;font-size:20px;font-weight:650;letter-spacing:1px}
+nav{gap:24px;font-size:14px;color:#aab9c5}nav b{border-bottom:2px solid;line-height:38px}
+small,output{font:13px ui-monospace,monospace;color:var(--muted)}
+b,.icon{color:var(--accent)} .icon{display:inline-block;transform:skewX(-24deg);margin-right:9px;font-weight:900}
+header small,section label{margin-left:auto}
+canvas{width:100%;display:block;max-height:66vh;object-fit:contain;background:#111a23;border-radius:8px}
+select,button,input{border:1px solid #384553;padding:8px 13px;background:#1b242e;color:inherit;font:inherit;border-radius:6px}
+button,select{cursor:pointer}button:hover,select:hover,input:focus-visible{border-color:var(--accent)}
+.primary{background:var(--accent);color:#11291f;font-weight:650;min-width:76px;border-color:transparent}
+input{flex:1;accent-color:var(--accent)}form input{min-width:180px}
+label{font-size:14px;display:inline-flex;align-items:center;gap:5px}
+output{line-height:1.7}hr{border:0;border-top:1px solid #29333e}
+#cues{display:flex;gap:2px;overflow:hidden;margin:8px 0 0;background:#15212c;border-radius:4px}
+#cues button{white-space:nowrap;border-radius:0;border:0;font:12px ui-monospace,monospace;text-align:left;padding:6px 8px;overflow:hidden;text-overflow:ellipsis}
+#cues button.active{color:var(--accent);background:#21413e}
+#cues button:hover{background:#34445a}
+#time{min-width:128px;padding:0}#hint{display:block}#counter{min-width:130px}
+.row{justify-content:space-between}#event{color:#feba7a;margin-left:auto}
+@media(max-width:790px){body{font-size:13px}header{padding:11px 0 0}nav{margin:0;gap:18px}nav b{line-height:26px}footer,section,form{gap:6px}select,button,input{padding:6px 8px}section label{margin-left:0}.primary{min-width:54px}#time{order:4;flex-basis:100%}#counter{margin-left:auto;min-width:90px}#event{margin-left:0}}
+[hidden]{display:none!important} section{gap:8px} section label{margin-left:0}
+.compare{margin-left:0;font-weight:600;font-size:13px}.compare.a{color:#ffc18b}.compare.b{color:#79f3cf}
+section select{padding:7px 8px;font:14px system-ui} label select{color:var(--ink)}
+#cycles{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:#b9c9d6;margin:6px 0}
+#cycles span:nth-child(1){color:#ffc18b}#cycles span:nth-child(2),#cycles.single span{color:#79f3cf}
+</style>
+</head>
+<body>
+<header><h1><span class="icon">///</span> 人形动作实验室</h1>
+<nav><b>动作对照</b><a href="motion.html">真人动作</a><a href="live.html">连续动作</a><a href="arena.html">训练场</a><a href="traverse.html">越障场</a></nav>
+<small>本地工作台　·　120 Hz</small></header>
+<section>
+<select id="actor" aria-label="角色"><option value="NovaGrip">NOVA · 指节版</option><option value="NovaPro">NOVA · 分掌版</option><option value="Nova">NOVA · 原版</option></select>
+<select id="mode" aria-label="动作"><option>冲刺</option><option>跑步</option><option>慢走</option><option>急停</option><option>接步</option><option>连段</option><option>中断</option><option>点火</option><option>自编</option></select>
+<select id="view" aria-label="视角"><option>背面</option><option>侧面</option><option>跟拍</option><option>斜前</option></select>
+<label class="compare a">A <select id="pair" aria-label="A 动作版本"></select></label>
+<label class="compare b" id="versionWrap">B <select id="version" aria-label="B 动作版本"></select></label>
+<label class="compare" id="modelWrap">模型 A <select id="modelA" aria-label="A 模型"></select></label>
+<select id="sync" aria-label="同步方式"><option value="time">同一时刻</option><option value="phase">同一步态相位</option></select>
+<label><input type="checkbox" id="guides" checked> 中线和支撑</label><label><input type="checkbox" id="bones"> 骨架</label>
+</section>
+<div id="cycles"></div>
+<canvas id="stage" width=1440 height=720 aria-label="人物动作对照"></canvas>
+<div id="cues"></div>
+<footer><button class="primary" id="play">暂停</button><button id="prev">−1 帧</button><button id="next">+1 帧</button><input id="time" aria-label="播放时间" type="range" value="0" min="0" max="359">
+<output id="counter">准备模型…</output>
+<select id="rate" aria-label="播放倍率"><option value="1">原速</option><option value=".5">半速</option><option value=".25">¼ 速</option><option value=".1">⅒ 速</option></select></footer>
+<hr><div class="row"><b>编排动作</b><small>空格播放　← → 单帧　点击时间条中的动作可跳转</small><output id="event"></output></div>
+<form id="prompt"><input id="words" value="运动员，侧面，冲刺0.72秒，急停0.45秒，出拳0.24秒，格挡0.38秒，左拳0.5秒，再冲刺" aria-label="中文动作指令"><button class="primary">生成回放</button></form>
+<output id="hint">连续动作支持慢走、跑步、冲刺、急停、出拳、左拳和格挡。多段用逗号分隔。橙点标出头关节，绿色标记计划支撑。可试“运动员，前掌滚动，侧面，同相位，低位全速冲刺”。</output>
+<script type="module" src="/dist/app.js"></script>
+</body></html>

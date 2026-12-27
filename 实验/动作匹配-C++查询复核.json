@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/orangeduck/Motion-Matching/tree/57b7250e0d34a4e456a34d47e24c2f05fdcc711e",
+  "n": 14334,
+  "d": 27,
+  "ranges": 42,
+  "samples": 420,
+  "seed": 7213,
+  "changed": 335,
+  "crossClip": 310,
+  "oppositeContact": 10,
+  "dropContact": 9,
+  "airToContact": 12,
+  "agree": 420,
+  "maxAbsCostDelta": 4.999378688808065e-11,
+  "mismatch": [],
+  "ms": [
+    0.19916599999999818,
+    0.4030000000000058,
+    2.176957999999999
+  ],
+  "note": "Mixed foot and trajectory queries with deterministic perturbations for implementation parity. No blending yet. Contact conflicts are observations in a stress set, not gameplay error rate."
+}

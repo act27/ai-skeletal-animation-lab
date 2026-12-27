@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>潮线 · 动作穿越场</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/deck.css"></head>
+<body class="coast">
+<canvas id="viewport" tabindex="0" aria-label="海岸高台越障实验，拖动可检查手脚接触"></canvas>
+<main id="hud">
+<header><h1><mark>///</mark> 潮线越障场</h1><nav><a href="/">动作对照</a><a href="motion.html">真人动作</a><a href="arena.html">训练场</a><b>越障场</b></nav>
+<div class="tools">
+<select id="lane" aria-label="场地"><option>海岬</option><option>礁岸</option><option>灯塔</option></select>
+<select id="camera" aria-label="镜头"><option>追随</option><option>侧面</option><option>背后</option><option>斜前</option><option>全景</option></select>
+<button id="guide">诊断</button><button id="assist">自动抓绳</button></div></header>
+<div class="stats">
+<div class="stat"><span class="sub" id="mode">陆澈 / 海岬</span><div id="cue">助跑</div><div id="phase"></div><span class="extra" id="target"></span></div>
+<div class="stat" style="text-align:right"><span class="sub">行程</span><strong class="num"><span id="distance">0</span><em>m</em></strong><div id="counter"></div><small id="status"></small></div>
+</div>
+<div id="toast" role="status"></div><pre id="debug" hidden></pre>
+<div class="spacer"></div>
+<div class="coursebar"><div id="progress"></div><div id="marks"></div></div>
+<section class="controls">
+<div class="buttons">
+<button data-hold="W"><kbd>W</kbd>前进</button><button data-hold="A"><kbd>A</kbd>左移</button><button data-hold="D"><kbd>D</kbd>右移</button><button data-hold="S"><kbd>S</kbd>后退</button>
+<button id="act"><kbd>空格</kbd><span id="verb">翻越</span></button><button id="grip"><kbd>E</kbd>抓绳 / 松手</button></div>
+<span class="hint" id="hint">按方向键接管　拖动环视　滚轮缩放</span>
+</section>
+<footer>
+<div class="row"><select id="from" aria-label="起点"><option>起点</option><option>高墙</option><option>绳摆</option></select>
+<button id="demo" class="primary">演练</button><button id="reset">自由操作</button><button id="retry">检查点</button><button id="replay">重放</button></div>
+<div class="row"><small id="time">0.00 s</small><button id="pause">暂停</button><button id="step">+1 帧</button>
+<select id="speed" aria-label="时间倍率"><option value="1">原速</option><option value=".5">半速</option><option value=".25">¼ 速</option><option value=".1">⅒ 速</option></select></div>
+</footer>
+</main><div id="loading">正在准备海岸路线</div>
+<script type="module" src="/dist/traverse.js"></script>
+</body></html>

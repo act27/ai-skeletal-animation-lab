@@ -1,0 +1,198 @@
+[
+  {
+    "repo": "nv-tlabs/kimodo",
+    "checkedUTC": "2026-12-26",
+    "sha": "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+    "committed": "2026-10-15T20:41:05Z",
+    "commit": "https://github.com/nv-tlabs/kimodo/commit/e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954"
+  },
+  {
+    "repo": "GuyTevet/motion-diffusion-model",
+    "checkedUTC": "2026-12-26",
+    "sha": "ef8edce6a53c6ab19e53b4d4dcf15bc0bc60a778",
+    "committed": "2025-10-01T00:29:26Z",
+    "commit": "https://github.com/GuyTevet/motion-diffusion-model/commit/ef8edce6a53c6ab19e53b4d4dcf15bc0bc60a778"
+  },
+  {
+    "repo": "facebookresearch/sam-3d-body",
+    "checkedUTC": "2026-12-26",
+    "sha": "b5c765a0d89d789985e186d396315e7590887b94",
+    "committed": "2026-02-19T18:16:00Z",
+    "commit": "https://github.com/facebookresearch/sam-3d-body/commit/b5c765a0d89d789985e186d396315e7590887b94"
+  },
+  {
+    "repo": "orangeduck/Motion-Matching",
+    "checkedUTC": "2026-12-26",
+    "sha": "57b7250e0d34a4e456a34d47e24c2f05fdcc711e",
+    "committed": "2025-02-06T03:15:47Z",
+    "commit": "https://github.com/orangeduck/Motion-Matching/commit/57b7250e0d34a4e456a34d47e24c2f05fdcc711e"
+  },
+  {
+    "repo": "ubisoft/ubisoft-laforge-animation-dataset",
+    "checkedUTC": "2026-12-26",
+    "sha": "94084601bacdf9cc3764b5c73daaeccae6035fac",
+    "committed": "2021-11-22T13:37:58Z",
+    "commit": "https://github.com/ubisoft/ubisoft-laforge-animation-dataset/commit/94084601bacdf9cc3764b5c73daaeccae6035fac"
+  },
+  {
+    "repo": "pixiv/three-vrm",
+    "checkedUTC": "2026-12-26",
+    "sha": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+    "committed": "2026-12-22T07:53:11Z",
+    "commit": "https://github.com/pixiv/three-vrm/commit/d381848d37a6342b9e4b0c1dc94a91e0d0b95648"
+  },
+  {
+    "repo": "xbpeng/DeepMimic",
+    "checkedUTC": "2026-12-26",
+    "sha": "1f915c52fcd4b95b5f5f15b759ae91bd81e9a801",
+    "committed": "2025-11-27T16:14:13Z",
+    "commit": "https://github.com/xbpeng/DeepMimic/commit/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801"
+  },
+  {
+    "repo": "DeepMotionEditing/deep-motion-editing",
+    "checkedUTC": "2026-12-26",
+    "sha": "74fff8fb35e6378351d03fb14ee22fccae28b0bf",
+    "committed": "2021-10-14T13:24:49Z",
+    "commit": "https://github.com/DeepMotionEditing/deep-motion-editing/commit/74fff8fb35e6378351d03fb14ee22fccae28b0bf"
+  },
+  {
+    "repo": "google-ai-edge/mediapipe",
+    "checkedUTC": "2026-12-26",
+    "sha": "e41c6b6251f5a469f031e876ccd7d287568b0e2b",
+    "committed": "2026-12-25T06:15:07Z",
+    "commit": "https://github.com/google-ai-edge/mediapipe/commit/e41c6b6251f5a469f031e876ccd7d287568b0e2b"
+  },
+  {
+    "repo": "EL4CTEO/blender-skills",
+    "checkedUTC": "2026-12-26",
+    "sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+    "committed": "2026-12-22T22:58:46Z",
+    "commit": "https://github.com/EL4CTEO/blender-skills/commit/04fbfe6f4e93a9c9df623144e4ba64e43645a58b"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "checkedUTC": "2026-12-26",
+    "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+    "committed": "2026-12-23T12:51:01Z",
+    "commit": "https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31"
+  },
+  {
+    "repo": "SummerEngine/summer",
+    "checkedUTC": "2026-12-26",
+    "sha": "1980257964b815c852d20bcb4c90b565ec19d988",
+    "committed": "2026-12-15T18:09:46Z",
+    "commit": "https://github.com/SummerEngine/summer/commit/1980257964b815c852d20bcb4c90b565ec19d988"
+  },
+  {
+    "repo": "microsoft/MoCapAct",
+    "checkedUTC": "2026-12-26",
+    "sha": "58bbb0047942708d20abb4fb191e9771de30ea1e",
+    "committed": "2026-09-30T23:03:53Z",
+    "commit": "https://github.com/microsoft/MoCapAct/commit/58bbb0047942708d20abb4fb191e9771de30ea1e"
+  },
+  {
+    "repo": "OpenMotionLab/MotionGPT",
+    "checkedUTC": "2026-12-26",
+    "sha": "001aaca8d0ee218fc17f8265d11ac124044fe42f",
+    "committed": "2025-07-01T18:22:15Z",
+    "commit": "https://github.com/OpenMotionLab/MotionGPT/commit/001aaca8d0ee218fc17f8265d11ac124044fe42f"
+  },
+  {
+    "repo": "EricGuo5513/momask-codes",
+    "checkedUTC": "2026-12-26",
+    "sha": "94a6636c9c463b7a9414c3401a6f1b67e6c51824",
+    "committed": "2024-09-13T19:09:40Z",
+    "commit": "https://github.com/EricGuo5513/momask-codes/commit/94a6636c9c463b7a9414c3401a6f1b67e6c51824"
+  },
+  {
+    "repo": "GuyTevet/CLoSD",
+    "checkedUTC": "2026-12-26",
+    "sha": "d8950bdb78312fcd2844f336b3fc079e7368c87f",
+    "committed": "2025-05-02T04:47:20Z",
+    "commit": "https://github.com/GuyTevet/CLoSD/commit/d8950bdb78312fcd2844f336b3fc079e7368c87f"
+  },
+  {
+    "repo": "facebookresearch/fairmotion",
+    "checkedUTC": "2026-12-26",
+    "sha": "e400e564deac93bb74ffecd9c366d76b3406e217",
+    "committed": "2022-12-22T16:55:25Z",
+    "commit": "https://github.com/facebookresearch/fairmotion/commit/e400e564deac93bb74ffecd9c366d76b3406e217"
+  },
+  {
+    "repo": "davrempe/contact-human-dynamics",
+    "checkedUTC": "2026-12-26",
+    "sha": "4018d85bfaec62c667d31155776d499e04336f31",
+    "committed": "2021-10-09T22:36:09Z",
+    "commit": "https://github.com/davrempe/contact-human-dynamics/commit/4018d85bfaec62c667d31155776d499e04336f31"
+  },
+  {
+    "repo": "ZhengyiLuo/PHC",
+    "checkedUTC": "2026-12-26",
+    "sha": "846988d433ce1f341e85ac6fbd2cd51911bb3341",
+    "committed": "2025-08-21T18:34:22Z",
+    "commit": "https://github.com/ZhengyiLuo/PHC/commit/846988d433ce1f341e85ac6fbd2cd51911bb3341"
+  },
+  {
+    "repo": "yohanshin/WHAM",
+    "checkedUTC": "2026-12-26",
+    "sha": "2b54f7797391c94876848b905ed875b154c4a295",
+    "committed": "2024-04-18T19:21:17Z",
+    "commit": "https://github.com/yohanshin/WHAM/commit/2b54f7797391c94876848b905ed875b154c4a295"
+  },
+  {
+    "repo": "zju3dv/GVHMR",
+    "checkedUTC": "2026-12-26",
+    "sha": "07baa88d928103957f43689edb19abf5a8fba2f5",
+    "committed": "2026-12-14T04:21:37Z",
+    "commit": "https://github.com/zju3dv/GVHMR/commit/07baa88d928103957f43689edb19abf5a8fba2f5"
+  },
+  {
+    "repo": "YanjieZe/GMR",
+    "checkedUTC": "2026-12-26",
+    "sha": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+    "committed": "2026-10-22T17:04:45Z",
+    "commit": "https://github.com/YanjieZe/GMR/commit/25f56db79ac411258b377b6d4ccba0c8ff3372ac"
+  },
+  {
+    "repo": "atticus-lv/kimodo_motion",
+    "checkedUTC": "2026-12-26",
+    "sha": "5517e873061f619e0beeaaade78de19cefa289bc",
+    "committed": "2026-06-19T03:04:25Z",
+    "commit": "https://github.com/atticus-lv/kimodo_motion/commit/5517e873061f619e0beeaaade78de19cefa289bc"
+  },
+  {
+    "repo": "Tencent-Hunyuan/HY-Motion-1.0",
+    "checkedUTC": "2026-12-26",
+    "sha": "c71ea6c694d8f221c742ff435d9447fa88f91707",
+    "committed": "2026-11-13T08:51:07Z",
+    "commit": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0/commit/c71ea6c694d8f221c742ff435d9447fa88f91707"
+  },
+  {
+    "repo": "ou524u/MotionCritic",
+    "checkedUTC": "2026-12-26",
+    "sha": "db52dc4d0bbe89196d8b58a491ba0e642844fcd4",
+    "committed": "2026-12-21T05:14:36Z",
+    "commit": "https://github.com/ou524u/MotionCritic/commit/db52dc4d0bbe89196d8b58a491ba0e642844fcd4"
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "checkedUTC": "2026-12-26",
+    "sha": "0fe7e6bb91025073059da5e532e569a2e0f377a0",
+    "committed": "2026-12-24T10:06:48Z",
+    "commit": "https://github.com/mrdoob/three.js/commit/0fe7e6bb91025073059da5e532e569a2e0f377a0"
+  },
+  {
+    "repo": "guillaumeblanc/ozz-animation",
+    "checkedUTC": "2026-12-26",
+    "sha": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+    "committed": "2026-08-01T21:18:57Z",
+    "commit": "https://github.com/guillaumeblanc/ozz-animation/commit/744eb9d99f606eda849acb0b1204f7a3dc20bca1"
+  },
+  {
+    "repo": "EricGuo5513/HumanML3D",
+    "checkedUTC": "2026-12-26",
+    "sha": "9176e8fb446b71c7d2a725eb5cf6fec1ae3b3c23",
+    "committed": "2024-08-18T00:18:35Z",
+    "commit": "https://github.com/EricGuo5513/HumanML3D/commit/9176e8fb446b71c7d2a725eb5cf6fec1ae3b3c23"
+  }
+]

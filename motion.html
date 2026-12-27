@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>步态研究室 · 真人动作</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<header>
+ <h1><svg width="31" height="27" viewBox="0 0 31 27" fill="none" aria-hidden="true"><path d="M2 24 13 4l4 7-7 13m6 0 5-9 6 9" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg>步态研究室</h1>
+ <nav><a href="./">动作对照</a><strong>真人动作</strong><a href="live.html">连续动作</a><a href="arena.html">训练场</a><a href="traverse.html">越障场</a></nav>
+ <a id="asset" class="download" download>保存角色 GLB <span>↓</span></a>
+</header>
+<main>
+ <aside>
+  <div class="library-head"><h2>动作库</h2><span id="count"></span></div>
+  <div class="actors" id="actors" role="group" aria-label="选择角色"></div>
+  <label class="search"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 6 6"/></svg><input type="search" id="filter" placeholder="搜索动作或编号" aria-label="搜索动作或编号"></label>
+  <div id="groups" class="groups"></div>
+  <div id="list" aria-label="动作列表"></div>
+  <div class="source">动捕来自 <a href="https://accad.osu.edu/research/motion-lab/mocap-system-and-data" rel="noreferrer" target="_blank">ACCAD</a> · The Ohio State University<br>Open Motion Project · <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer" target="_blank">CC BY 3.0</a><br>模型来自 <a id="credit" rel="noreferrer" target="_blank">Grab3D</a> · CC0　已重定向与修正</div>
+ </aside>
+ <article>
+  <div class="stage" id="stage">
+   <canvas id="view" aria-label="三维动作回放。拖动旋转视角，滚轮缩放"></canvas>
+   <div class="caption"><div class="take" id="take"></div><h2 id="title">载入动作库</h2></div>
+   <div class="views" id="views" aria-label="观察视角"></div>
+   <div class="legend"><span id="status">加载中</span><span id="speed"></span></div>
+   <div class="overlays"><button id="track" aria-pressed="true">轨迹</button><button id="skel" aria-pressed="false">骨架</button><button id="reset" title="恢复机位和缩放">复位</button></div>
+   <div id="loading">正在读取本地角色…</div>
+  </div>
+  <section aria-label="时间轴">
+   <div class="toolbar">
+    <div class="transport"><button id="previous" title="后退一帧（←）" aria-label="上一帧">|◀</button><button id="play" aria-label="播放或暂停" title="播放或暂停（空格）">Ⅱ</button><button id="next" title="前进一帧（→）" aria-label="下一帧">▶|</button></div>
+    <output id="time"></output>
+    <label class="rate"><select id="rate" aria-label="播放速度"><option value=".1">0.1 倍</option><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value=".75">0.75 倍</option><option value="1" selected>原速</option><option value="1.5">1.5 倍</option></select></label>
+    <button id="loop" aria-pressed="true" title="循环在结束后回到开头">循环</button>
+    <span class="detail" id="counter"></span>
+   </div>
+   <div class="lanes">
+    <div class="labels"><span>左脚</span><span>右脚</span></div>
+    <div class="ruler">
+     <canvas id="contacts"></canvas>
+     <input type="range" min="0" max="100" step="1" value="0" id="slider" aria-label="按一百二十分之一秒步进">
+    </div>
+   </div>
+   <div class="hint"><span>色条为估计支撑，空白为摆动</span><span>拖动转镜头　滚轮缩放　空格暂停　← → 逐帧</span></div>
+  </section>
+ </article>
+</main>
+<script type="module" src="dist/motion-study.js"></script>
+</body></html>

@@ -1,0 +1,3087 @@
+{
+  "seeds": [
+    1549,
+    8113,
+    41711,
+    128257,
+    6517,
+    39797,
+    9839,
+    18791
+  ],
+  "paths": [
+    "另八组"
+  ],
+  "summary": {
+    "legacy": {
+      "count": 1440,
+      "opposed": 31,
+      "opposite": [
+        {
+          "frame": 1052,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B12-A",
+          "index": 4563,
+          "into": "m-B15-A",
+          "target": 5956,
+          "phase": 4.8,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.9177643656730652,
+          "entrySpeed": 0.43020009994506836,
+          "score": 38.882186228583436,
+          "angleCorrection": -0.2141903584175786,
+          "request": 1052,
+          "wait": 0,
+          "seed": 1549
+        },
+        {
+          "frame": 3255,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1901,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.7096821069717407,
+          "entrySpeed": 0.5022769570350647,
+          "score": 32.78344254110691,
+          "angleCorrection": -0.12502751139039603,
+          "request": 3255,
+          "wait": 0,
+          "seed": 1549
+        },
+        {
+          "frame": 3959,
+          "cmd": "left",
+          "automatic": false,
+          "from": "m-B6-A",
+          "index": 10046,
+          "into": "m-B9-A",
+          "target": 2371,
+          "phase": 4.866666666666666,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 0.7469396591186523,
+          "entrySpeed": 0.6759788393974304,
+          "score": 31.861048765133198,
+          "angleCorrection": 0.262520090737615,
+          "request": 3959,
+          "wait": 0,
+          "seed": 1549
+        },
+        {
+          "frame": 5885,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B3-A",
+          "index": 766,
+          "into": "m-B15-A",
+          "target": 5944,
+          "phase": 4.6,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.0558542013168335,
+          "entrySpeed": 0.5616286396980286,
+          "score": 26.948835095623505,
+          "angleCorrection": -0.0874404703551015,
+          "request": 5880,
+          "wait": 5,
+          "seed": 1549
+        },
+        {
+          "frame": 7397,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C05-A",
+          "index": 1538,
+          "into": "m-B15-A",
+          "target": 5943,
+          "phase": 4.583333333333333,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.69795560836792,
+          "entrySpeed": 0.5738277435302734,
+          "score": 36.4254986238476,
+          "angleCorrection": -0.08275949035818186,
+          "request": 7390,
+          "wait": 7,
+          "seed": 1549
+        },
+        {
+          "frame": 2263,
+          "cmd": "left",
+          "automatic": false,
+          "from": "m-B3-A",
+          "index": 775,
+          "into": "m-B9-A",
+          "target": 2371,
+          "phase": 4.866666666666666,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 1.0526975393295288,
+          "entrySpeed": 0.6759788393974304,
+          "score": 23.927455428411893,
+          "angleCorrection": 0.262520090737615,
+          "request": 2263,
+          "wait": 0,
+          "seed": 8113
+        },
+        {
+          "frame": 2548,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B6-A",
+          "index": 9940,
+          "into": "m-B15-A",
+          "target": 5959,
+          "phase": 4.85,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.7481415867805481,
+          "entrySpeed": 0.40372368693351746,
+          "score": 38.32379868029066,
+          "angleCorrection": -0.2674973626905164,
+          "request": 2548,
+          "wait": 0,
+          "seed": 8113
+        },
+        {
+          "frame": 2759,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B1-A",
+          "index": 227,
+          "into": "m-B15-A",
+          "target": 5946,
+          "phase": 4.633333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.8117466568946838,
+          "entrySpeed": 0.537406861782074,
+          "score": 33.84117420839869,
+          "angleCorrection": -0.09983159055049029,
+          "request": 2759,
+          "wait": 0,
+          "seed": 8113
+        },
+        {
+          "frame": 4676,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C24-A",
+          "index": 13579,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.3405078053474426,
+          "entrySpeed": 0.5022769570350647,
+          "score": 24.613261432911344,
+          "angleCorrection": -0.12502751139039603,
+          "request": 4676,
+          "wait": 0,
+          "seed": 8113
+        },
+        {
+          "frame": 1797,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13765,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.31495004892349243,
+          "entrySpeed": 0.5022769570350647,
+          "score": 25.558164996984473,
+          "angleCorrection": -0.12502751139039603,
+          "request": 1797,
+          "wait": 0,
+          "seed": 41711
+        },
+        {
+          "frame": 5161,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13787,
+          "into": "m-B15-A",
+          "target": 5956,
+          "phase": 4.8,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.080617070198059,
+          "entrySpeed": 0.43020009994506836,
+          "score": 54.604005157726746,
+          "angleCorrection": -0.2141903584175786,
+          "request": 5161,
+          "wait": 0,
+          "seed": 41711
+        },
+        {
+          "frame": 9918,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C05-A",
+          "index": 1524,
+          "into": "m-B15-A",
+          "target": 5951,
+          "phase": 4.716666666666667,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.2654869556427002,
+          "entrySpeed": 0.4801288843154907,
+          "score": 46.289830047284966,
+          "angleCorrection": -0.1459495975920042,
+          "request": 9918,
+          "wait": 0,
+          "seed": 41711
+        },
+        {
+          "frame": 374,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13784,
+          "into": "m-B15-A",
+          "target": 5956,
+          "phase": 4.8,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.9369805455207825,
+          "entrySpeed": 0.43020009994506836,
+          "score": 46.84829451978633,
+          "angleCorrection": -0.2141903584175786,
+          "request": 374,
+          "wait": 0,
+          "seed": 128257
+        },
+        {
+          "frame": 2051,
+          "cmd": "left",
+          "automatic": false,
+          "from": "m-C24-A",
+          "index": 13601,
+          "into": "m-B9-A",
+          "target": 2371,
+          "phase": 4.866666666666666,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 1.0632296800613403,
+          "entrySpeed": 0.6759788393974304,
+          "score": 49.214361275050585,
+          "angleCorrection": 0.262520090737615,
+          "request": 2051,
+          "wait": 0,
+          "seed": 128257
+        },
+        {
+          "frame": 3889,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C26-A",
+          "index": 13985,
+          "into": "m-B15-A",
+          "target": 5955,
+          "phase": 4.783333333333333,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.5015474557876587,
+          "entrySpeed": 0.43955081701278687,
+          "score": 43.16177793829235,
+          "angleCorrection": -0.1989814733439168,
+          "request": 3889,
+          "wait": 0,
+          "seed": 128257
+        },
+        {
+          "frame": 4444,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C05-A",
+          "index": 1527,
+          "into": "m-B15-A",
+          "target": 5948,
+          "phase": 4.666666666666667,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.3339186906814575,
+          "entrySpeed": 0.5137768387794495,
+          "score": 47.2089356319065,
+          "angleCorrection": -0.11548371066386309,
+          "request": 4444,
+          "wait": 0,
+          "seed": 128257
+        },
+        {
+          "frame": 4896,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B3-A",
+          "index": 816,
+          "into": "m-B15-A",
+          "target": 5954,
+          "phase": 4.766666666666667,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.0500895977020264,
+          "entrySpeed": 0.4492356479167938,
+          "score": 40.25976186763784,
+          "angleCorrection": -0.18383804907137954,
+          "request": 4896,
+          "wait": 0,
+          "seed": 6517
+        },
+        {
+          "frame": 5640,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1909,
+          "into": "m-B15-A",
+          "target": 5946,
+          "phase": 4.633333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.6851464509963989,
+          "entrySpeed": 0.537406861782074,
+          "score": 30.141500399513113,
+          "angleCorrection": -0.09983159055049029,
+          "request": 5640,
+          "wait": 0,
+          "seed": 6517
+        },
+        {
+          "frame": 8731,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B6-A",
+          "index": 9930,
+          "into": "m-B15-A",
+          "target": 5950,
+          "phase": 4.7,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.71124666929245,
+          "entrySpeed": 0.49107658863067627,
+          "score": 36.27212227249747,
+          "angleCorrection": -0.13459747855598536,
+          "request": 8731,
+          "wait": 0,
+          "seed": 6517
+        },
+        {
+          "frame": 1030,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B9-A",
+          "index": 2422,
+          "into": "m-B15-A",
+          "target": 5948,
+          "phase": 4.666666666666667,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.4358496069908142,
+          "entrySpeed": 0.5137768387794495,
+          "score": 30.155475506697336,
+          "angleCorrection": -0.11548371066386309,
+          "request": 1030,
+          "wait": 0,
+          "seed": 39797
+        },
+        {
+          "frame": 3842,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13786,
+          "into": "m-B15-A",
+          "target": 5956,
+          "phase": 4.8,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.0327383279800415,
+          "entrySpeed": 0.43020009994506836,
+          "score": 52.70366493859731,
+          "angleCorrection": -0.2141903584175786,
+          "request": 3842,
+          "wait": 0,
+          "seed": 39797
+        },
+        {
+          "frame": 6600,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13772,
+          "into": "m-B15-A",
+          "target": 5950,
+          "phase": 4.7,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.46111229062080383,
+          "entrySpeed": 0.49107658863067627,
+          "score": 29.277957190357483,
+          "angleCorrection": -0.13459747855598536,
+          "request": 6600,
+          "wait": 0,
+          "seed": 39797
+        },
+        {
+          "frame": 2164,
+          "cmd": "left",
+          "automatic": false,
+          "from": "m-B12-A",
+          "index": 4519,
+          "into": "m-B9-A",
+          "target": 2371,
+          "phase": 4.866666666666666,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 0.7382411956787109,
+          "entrySpeed": 0.6759788393974304,
+          "score": 26.40456598359933,
+          "angleCorrection": 0.262520090737615,
+          "request": 2164,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 3788,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C05-A",
+          "index": 1539,
+          "into": "m-B15-A",
+          "target": 5943,
+          "phase": 4.583333333333333,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.739303469657898,
+          "entrySpeed": 0.5738277435302734,
+          "score": 33.921425233642935,
+          "angleCorrection": -0.08275949035818186,
+          "request": 3782,
+          "wait": 6,
+          "seed": 9839
+        },
+        {
+          "frame": 4287,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B9-A",
+          "index": 2357,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.7426803708076477,
+          "entrySpeed": 0.5022769570350647,
+          "score": 34.787225312521265,
+          "angleCorrection": -0.12502751139039603,
+          "request": 4287,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 5643,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B24-A",
+          "index": 7717,
+          "into": "m-B15-A",
+          "target": 5956,
+          "phase": 4.8,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.16643349826335907,
+          "entrySpeed": 0.43020009994506836,
+          "score": 28.197016481061098,
+          "angleCorrection": -0.2141903584175786,
+          "request": 5643,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 8829,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C25-A",
+          "index": 13792,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.308645486831665,
+          "entrySpeed": 0.5022769570350647,
+          "score": 61.91367713097598,
+          "angleCorrection": -0.12502751139039603,
+          "request": 8829,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 8956,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B6-A",
+          "index": 9918,
+          "into": "m-B15-A",
+          "target": 5946,
+          "phase": 4.633333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.7274085283279419,
+          "entrySpeed": 0.537406861782074,
+          "score": 29.70709835881859,
+          "angleCorrection": -0.09983159055049029,
+          "request": 8956,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 9562,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B4-A",
+          "index": 8643,
+          "into": "m-B15-A",
+          "target": 5949,
+          "phase": 4.683333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.5445383787155151,
+          "entrySpeed": 0.5022769570350647,
+          "score": 32.99946723310388,
+          "angleCorrection": -0.12502751139039603,
+          "request": 9562,
+          "wait": 0,
+          "seed": 9839
+        },
+        {
+          "frame": 2719,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-B9-A",
+          "index": 2365,
+          "into": "m-B15-A",
+          "target": 5946,
+          "phase": 4.633333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.7069348096847534,
+          "entrySpeed": 0.537406861782074,
+          "score": 31.08760266541235,
+          "angleCorrection": -0.09983159055049029,
+          "request": 2719,
+          "wait": 0,
+          "seed": 18791
+        },
+        {
+          "frame": 8539,
+          "cmd": "around",
+          "automatic": false,
+          "from": "m-C05-A",
+          "index": 1539,
+          "into": "m-B15-A",
+          "target": 5943,
+          "phase": 4.583333333333333,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.739303469657898,
+          "entrySpeed": 0.5738277435302734,
+          "score": 33.921425233642935,
+          "angleCorrection": -0.08275949035818186,
+          "request": 8533,
+          "wait": 6,
+          "seed": 18791
+        }
+      ],
+      "superseded": 4,
+      "bridges": 0,
+      "completed": 0,
+      "stats": {
+        "hip": [
+          6.535,
+          16.381,
+          25.183,
+          33.752
+        ],
+        "bend": [
+          7.163,
+          15.334,
+          22.618,
+          34.205
+        ],
+        "snap": [
+          3.932,
+          10.99,
+          22.476,
+          36.02
+        ],
+        "hand": [
+          39.527,
+          136.162,
+          148.914,
+          170.465
+        ],
+        "ankle": [
+          47.237,
+          131.113,
+          148.157,
+          165.767
+        ],
+        "floor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "height": [
+          0,
+          62.253,
+          252.712,
+          337.221
+        ],
+        "slide": [
+          0,
+          52.536,
+          86.643,
+          116.694
+        ],
+        "drift": [
+          35.293,
+          83.477,
+          153.041,
+          186.487
+        ],
+        "touch": [
+          16.885,
+          74.864,
+          143.847,
+          186.487
+        ],
+        "clearance": [
+          6.637,
+          59.531,
+          128.605,
+          354.45
+        ],
+        "release": [
+          0,
+          0,
+          54.028,
+          95.131
+        ]
+      },
+      "worst": {
+        "hip": [
+          [
+            128257,
+            4764,
+            "right",
+            "C10",
+            "C14",
+            33.752,
+            4770
+          ],
+          [
+            128257,
+            7018,
+            "back",
+            "C26",
+            "B6",
+            28.999,
+            7026
+          ],
+          [
+            1549,
+            8638,
+            "back",
+            "C27",
+            "B6",
+            28.508,
+            8642
+          ],
+          [
+            6517,
+            2830,
+            "sideR",
+            "C03",
+            "C25",
+            28.357,
+            2832
+          ],
+          [
+            41711,
+            7804,
+            "back",
+            "C03",
+            "B6",
+            28.046,
+            7808
+          ],
+          [
+            8113,
+            5363,
+            "walk",
+            "C10",
+            "C04",
+            26.791,
+            5372
+          ]
+        ],
+        "bend": [
+          [
+            128257,
+            9142,
+            "sideR",
+            "C05",
+            "C25",
+            34.205,
+            9150
+          ],
+          [
+            41711,
+            9726,
+            "sideL",
+            "C03",
+            "C24",
+            30.341,
+            9732
+          ],
+          [
+            128257,
+            4330,
+            "sideR",
+            "C01",
+            "C25",
+            25.692,
+            4336
+          ],
+          [
+            6517,
+            764,
+            "sideL",
+            "C01",
+            "C24",
+            25.667,
+            771
+          ],
+          [
+            1549,
+            3057,
+            "sideL",
+            "C05",
+            "C24",
+            24.441,
+            3063
+          ],
+          [
+            128257,
+            8594,
+            "sideL",
+            "C05",
+            "C24",
+            24.441,
+            8600
+          ]
+        ],
+        "snap": [
+          [
+            128257,
+            9142,
+            "sideR",
+            "C05",
+            "C25",
+            36.02,
+            9150
+          ],
+          [
+            41711,
+            9726,
+            "sideL",
+            "C03",
+            "C24",
+            32.783,
+            9732
+          ],
+          [
+            1549,
+            9456,
+            "sideL",
+            "C05",
+            "C24",
+            28.373,
+            9458
+          ],
+          [
+            6517,
+            764,
+            "sideL",
+            "C01",
+            "C24",
+            27.63,
+            771
+          ],
+          [
+            41711,
+            7804,
+            "back",
+            "C03",
+            "B6",
+            25.292,
+            7808
+          ],
+          [
+            18791,
+            4299,
+            "around",
+            "C24",
+            "B15",
+            25.237,
+            4301
+          ]
+        ],
+        "hand": [
+          [
+            41711,
+            7790,
+            "run",
+            "C14",
+            "C03",
+            170.465,
+            7797
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            166.817,
+            9044
+          ],
+          [
+            18791,
+            7035,
+            "run",
+            "B24",
+            "C27",
+            165.115,
+            7092
+          ],
+          [
+            1549,
+            8552,
+            "run",
+            "B24",
+            "C27",
+            165.114,
+            8609
+          ],
+          [
+            39797,
+            2725,
+            "run",
+            "B24",
+            "C27",
+            165.114,
+            2782
+          ],
+          [
+            9839,
+            2620,
+            "run",
+            "B24",
+            "C27",
+            165.114,
+            2677
+          ]
+        ],
+        "ankle": [
+          [
+            6517,
+            2086,
+            "crouch",
+            "C05",
+            "C26",
+            165.767,
+            2092
+          ],
+          [
+            8113,
+            5183,
+            "crouch",
+            "C05",
+            "C26",
+            164.781,
+            5189
+          ],
+          [
+            8113,
+            6956,
+            "right",
+            "C27",
+            "C14",
+            164.602,
+            6961
+          ],
+          [
+            8113,
+            6753,
+            "crouch",
+            "C14",
+            "C26",
+            157.254,
+            6762
+          ],
+          [
+            128257,
+            4100,
+            "crouch",
+            "C02",
+            "C26",
+            155.788,
+            4106
+          ],
+          [
+            39797,
+            4798,
+            "around",
+            "C27",
+            "C17",
+            155.674,
+            4803
+          ]
+        ],
+        "floor": [
+          [
+            1549,
+            12,
+            "sideL",
+            "A1",
+            "C24",
+            0,
+            23
+          ],
+          [
+            1549,
+            25,
+            "right",
+            "C24",
+            "B12",
+            0,
+            28
+          ],
+          [
+            1549,
+            45,
+            "run",
+            "B12",
+            "C05",
+            0,
+            47
+          ],
+          [
+            1549,
+            140,
+            "walk",
+            "C03",
+            "C04",
+            0,
+            183
+          ],
+          [
+            1549,
+            229,
+            "around",
+            "C04",
+            "B15",
+            0,
+            238
+          ],
+          [
+            1549,
+            300,
+            "walk",
+            "B15",
+            "B1",
+            0,
+            305
+          ]
+        ],
+        "height": [
+          [
+            1549,
+            3057,
+            "sideL",
+            "C05",
+            "C24",
+            337.221,
+            3062
+          ],
+          [
+            128257,
+            8594,
+            "sideL",
+            "C05",
+            "C24",
+            337.221,
+            8599
+          ],
+          [
+            128257,
+            4330,
+            "sideR",
+            "C01",
+            "C25",
+            334.021,
+            4334
+          ],
+          [
+            9839,
+            1316,
+            "sideR",
+            "C05",
+            "C25",
+            310.994,
+            1319
+          ],
+          [
+            41711,
+            4818,
+            "sideR",
+            "C03",
+            "C25",
+            308.642,
+            4819
+          ],
+          [
+            1549,
+            1688,
+            "sideR",
+            "C05",
+            "C25",
+            288.892,
+            1691
+          ]
+        ],
+        "slide": [
+          [
+            128257,
+            9992,
+            "sideL",
+            "C05",
+            "C24",
+            116.694,
+            10000
+          ],
+          [
+            128257,
+            9142,
+            "sideR",
+            "C05",
+            "C25",
+            115.574,
+            9151
+          ],
+          [
+            6517,
+            764,
+            "sideL",
+            "C01",
+            "C24",
+            113.166,
+            772
+          ],
+          [
+            41711,
+            9726,
+            "sideL",
+            "C03",
+            "C24",
+            108.807,
+            9734
+          ],
+          [
+            9839,
+            6986,
+            "sideL",
+            "C02",
+            "C24",
+            107.503,
+            6992
+          ],
+          [
+            8113,
+            8946,
+            "run",
+            "C24",
+            "C01",
+            103.689,
+            8948
+          ]
+        ],
+        "drift": [
+          [
+            6517,
+            1920,
+            "crouch",
+            "C01",
+            "C26",
+            186.487,
+            1927
+          ],
+          [
+            39797,
+            4594,
+            "right",
+            "C05",
+            "C14",
+            182.614,
+            4601
+          ],
+          [
+            8113,
+            6956,
+            "right",
+            "C27",
+            "C14",
+            181.246,
+            6962
+          ],
+          [
+            1549,
+            6495,
+            "around",
+            "C05",
+            "C17",
+            180.739,
+            6501
+          ],
+          [
+            39797,
+            4798,
+            "around",
+            "C27",
+            "C17",
+            179.789,
+            4805
+          ],
+          [
+            41711,
+            4672,
+            "right",
+            "C04",
+            "C14",
+            174.013,
+            4677
+          ]
+        ],
+        "touch": [
+          [
+            6517,
+            1920,
+            "crouch",
+            "C01",
+            "C26",
+            186.487,
+            1927
+          ],
+          [
+            39797,
+            4594,
+            "right",
+            "C05",
+            "C14",
+            182.614,
+            4601
+          ],
+          [
+            1549,
+            6495,
+            "around",
+            "C05",
+            "C17",
+            180.739,
+            6501
+          ],
+          [
+            39797,
+            4798,
+            "around",
+            "C27",
+            "C17",
+            179.789,
+            4805
+          ],
+          [
+            41711,
+            4672,
+            "right",
+            "C04",
+            "C14",
+            174.013,
+            4677
+          ],
+          [
+            41711,
+            7691,
+            "right",
+            "C05",
+            "C14",
+            169.768,
+            7696
+          ]
+        ],
+        "clearance": [
+          [
+            18791,
+            8352,
+            "run",
+            "C11",
+            "C03",
+            354.45,
+            8355
+          ],
+          [
+            39797,
+            3605,
+            "run",
+            "C11",
+            "C03",
+            333.917,
+            3606
+          ],
+          [
+            41711,
+            6300,
+            "run",
+            "C04",
+            "C03",
+            264.882,
+            6301
+          ],
+          [
+            6517,
+            2784,
+            "run",
+            "C11",
+            "C03",
+            258.191,
+            2790
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            241.957,
+            9042
+          ],
+          [
+            6517,
+            7983,
+            "run",
+            "C04",
+            "C03",
+            237.613,
+            7984
+          ]
+        ],
+        "release": [
+          [
+            8113,
+            8946,
+            "run",
+            "C24",
+            "C01",
+            95.131,
+            8948
+          ],
+          [
+            41711,
+            7804,
+            "back",
+            "C03",
+            "B6",
+            94.98,
+            7809
+          ],
+          [
+            128257,
+            9992,
+            "sideL",
+            "C05",
+            "C24",
+            92.69,
+            10000
+          ],
+          [
+            1549,
+            7699,
+            "back",
+            "C05",
+            "B6",
+            86.643,
+            7702
+          ],
+          [
+            41711,
+            6043,
+            "back",
+            "C03",
+            "B6",
+            77.548,
+            6054
+          ],
+          [
+            9839,
+            6986,
+            "sideL",
+            "C02",
+            "C24",
+            75.409,
+            6992
+          ]
+        ]
+      }
+    },
+    "stride": {
+      "count": 1440,
+      "opposed": 10,
+      "opposite": [
+        {
+          "frame": 1703,
+          "cmd": "sideR",
+          "automatic": false,
+          "from": "m-C02-A",
+          "index": 1051,
+          "into": "m-B23-A",
+          "target": 7218,
+          "phase": 0.5166666666666667,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 1.1561377048492432,
+          "entrySpeed": 0.19821736216545105,
+          "score": 205.3867254771141,
+          "angleCorrection": 0,
+          "completion": "制动",
+          "started": 1688,
+          "request": 1688,
+          "wait": 15,
+          "seed": 1549
+        },
+        {
+          "frame": 2507,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1906,
+          "into": "m-B22-A",
+          "target": 7025,
+          "phase": 1.95,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.6923247575759888,
+          "entrySpeed": 0.19123707711696625,
+          "score": 187.5570799246205,
+          "angleCorrection": 0,
+          "completion": "收步",
+          "started": 2490,
+          "request": 2483,
+          "wait": 24,
+          "seed": 1549
+        },
+        {
+          "frame": 3090,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-C02-A",
+          "index": 996,
+          "into": "m-B22-A",
+          "target": 7027,
+          "phase": 1.9833333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 2.6928656101226807,
+          "entrySpeed": 0.20426417887210846,
+          "score": 280.50787321809037,
+          "angleCorrection": 0,
+          "completion": "制动",
+          "started": 3063,
+          "request": 3057,
+          "wait": 33,
+          "seed": 1549
+        },
+        {
+          "frame": 3907,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1906,
+          "into": "m-B22-A",
+          "target": 7025,
+          "phase": 1.95,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.6923247575759888,
+          "entrySpeed": 0.19123707711696625,
+          "score": 187.5570799246205,
+          "angleCorrection": 0,
+          "completion": "收步",
+          "started": 3890,
+          "request": 3890,
+          "wait": 17,
+          "seed": 8113
+        },
+        {
+          "frame": 5393,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1906,
+          "into": "m-B22-A",
+          "target": 7025,
+          "phase": 1.95,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.6923247575759888,
+          "entrySpeed": 0.19123707711696625,
+          "score": 187.5570799246205,
+          "angleCorrection": 0,
+          "completion": "收步",
+          "started": 5376,
+          "request": 5376,
+          "wait": 17,
+          "seed": 8113
+        },
+        {
+          "frame": 1474,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-C02-A",
+          "index": 1034,
+          "into": "m-B22-A",
+          "target": 7026,
+          "phase": 1.9666666666666666,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 1.6193816661834717,
+          "entrySpeed": 0.19763796031475067,
+          "score": 213.52578828740346,
+          "angleCorrection": 0,
+          "completion": "制动",
+          "started": 1438,
+          "request": 1438,
+          "wait": 36,
+          "seed": 128257
+        },
+        {
+          "frame": 7702,
+          "cmd": "sideR",
+          "automatic": false,
+          "from": "m-C02-A",
+          "index": 1018,
+          "into": "m-B23-A",
+          "target": 7219,
+          "phase": 0.5333333333333333,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 2.117260456085205,
+          "entrySpeed": 0.20849893987178802,
+          "score": 238.7089398737005,
+          "angleCorrection": 0,
+          "completion": "制动",
+          "started": 7666,
+          "request": 7666,
+          "wait": 36,
+          "seed": 6517
+        },
+        {
+          "frame": 2447,
+          "cmd": "sideR",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1941,
+          "into": "m-B23-A",
+          "target": 7218,
+          "phase": 0.5166666666666667,
+          "oldContact": 2,
+          "newContact": 1,
+          "speed": 0.48008161783218384,
+          "entrySpeed": 0.19821736216545105,
+          "score": 183.80737703754713,
+          "angleCorrection": 0,
+          "completion": "收步",
+          "started": 2430,
+          "request": 2430,
+          "wait": 17,
+          "seed": 9839
+        },
+        {
+          "frame": 5388,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-C02-A",
+          "index": 996,
+          "into": "m-B22-A",
+          "target": 7027,
+          "phase": 1.9833333333333334,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 2.6928656101226807,
+          "entrySpeed": 0.20426417887210846,
+          "score": 280.50787321809037,
+          "angleCorrection": 0,
+          "completion": "制动",
+          "started": 5361,
+          "request": 5356,
+          "wait": 32,
+          "seed": 9839
+        },
+        {
+          "frame": 7487,
+          "cmd": "sideL",
+          "automatic": false,
+          "from": "m-B2-A",
+          "index": 1906,
+          "into": "m-B22-A",
+          "target": 7025,
+          "phase": 1.95,
+          "oldContact": 1,
+          "newContact": 2,
+          "speed": 0.6923247575759888,
+          "entrySpeed": 0.19123707711696625,
+          "score": 187.5570799246205,
+          "angleCorrection": 0,
+          "completion": "收步",
+          "started": 7470,
+          "request": 7470,
+          "wait": 17,
+          "seed": 18791
+        }
+      ],
+      "superseded": 5,
+      "bridges": 194,
+      "completed": 144,
+      "stats": {
+        "hip": [
+          6.077,
+          12.267,
+          17.109,
+          20.908
+        ],
+        "bend": [
+          6.494,
+          14.667,
+          16.874,
+          20.174
+        ],
+        "snap": [
+          3.552,
+          9.823,
+          12.639,
+          19.787
+        ],
+        "hand": [
+          30.73,
+          129.598,
+          157.811,
+          170.407
+        ],
+        "ankle": [
+          44.15,
+          132.26,
+          145.426,
+          168.842
+        ],
+        "floor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "height": [
+          0,
+          32.3,
+          56.675,
+          80.617
+        ],
+        "slide": [
+          0,
+          23.065,
+          43.134,
+          67.857
+        ],
+        "drift": [
+          27.116,
+          68.4,
+          100.628,
+          181.293
+        ],
+        "touch": [
+          7.579,
+          40.33,
+          52.216,
+          82.353
+        ],
+        "clearance": [
+          2.982,
+          30.566,
+          74.936,
+          252.875
+        ],
+        "release": [
+          0,
+          10.515,
+          37.483,
+          50.852
+        ]
+      },
+      "worst": {
+        "hip": [
+          [
+            8113,
+            7723,
+            "back",
+            "C03",
+            "C02",
+            20.908,
+            7725
+          ],
+          [
+            128257,
+            747,
+            "sideR",
+            "C05",
+            "C02",
+            20.614,
+            782
+          ],
+          [
+            128257,
+            4330,
+            "sideR",
+            "C01",
+            "C02",
+            19.201,
+            4361
+          ],
+          [
+            1549,
+            3057,
+            "sideL",
+            "C01",
+            "C02",
+            18.006,
+            3092
+          ],
+          [
+            9839,
+            913,
+            "sideL",
+            "C14",
+            "C02",
+            17.996,
+            945
+          ],
+          [
+            39797,
+            244,
+            "sideL",
+            "C11",
+            "C02",
+            17.977,
+            279
+          ]
+        ],
+        "bend": [
+          [
+            41711,
+            9420,
+            "left",
+            "A1",
+            "B9",
+            20.174,
+            9422
+          ],
+          [
+            41711,
+            10204,
+            "stop",
+            "C01",
+            "C02",
+            20.016,
+            10212
+          ],
+          [
+            6517,
+            3068,
+            "sideR",
+            "C01",
+            "C02",
+            19.577,
+            3074
+          ],
+          [
+            18791,
+            7092,
+            "right",
+            "C27",
+            "C14",
+            18.829,
+            7099
+          ],
+          [
+            39797,
+            1916,
+            "stop",
+            "C05",
+            "C02",
+            18.774,
+            1922
+          ],
+          [
+            6517,
+            8026,
+            "sideR",
+            "C05",
+            "C02",
+            18.747,
+            8033
+          ]
+        ],
+        "snap": [
+          [
+            8113,
+            7492,
+            "right",
+            "C05",
+            "C14",
+            19.787,
+            7494
+          ],
+          [
+            41711,
+            9420,
+            "left",
+            "A1",
+            "B9",
+            18.986,
+            9422
+          ],
+          [
+            6517,
+            184,
+            "right",
+            "C05",
+            "C14",
+            18.022,
+            187
+          ],
+          [
+            18791,
+            5035,
+            "stop",
+            "C14",
+            "C02",
+            17.562,
+            5048
+          ],
+          [
+            8113,
+            4952,
+            "run",
+            "B22",
+            "C05",
+            16.478,
+            4958
+          ],
+          [
+            9839,
+            5858,
+            "right",
+            "C05",
+            "C14",
+            15.216,
+            5860
+          ]
+        ],
+        "hand": [
+          [
+            8113,
+            8946,
+            "run",
+            "C02",
+            "C03",
+            170.407,
+            8953
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            167.659,
+            9044
+          ],
+          [
+            128257,
+            3262,
+            "run",
+            "B25",
+            "C27",
+            165.132,
+            3303
+          ],
+          [
+            1549,
+            8552,
+            "run",
+            "B24",
+            "C27",
+            165.128,
+            8600
+          ],
+          [
+            8113,
+            6852,
+            "run",
+            "C26",
+            "C27",
+            165.128,
+            6900
+          ],
+          [
+            18791,
+            7822,
+            "run",
+            "B24",
+            "C27",
+            165.127,
+            7870
+          ]
+        ],
+        "ankle": [
+          [
+            18791,
+            7092,
+            "right",
+            "C27",
+            "C14",
+            168.842,
+            7100
+          ],
+          [
+            39797,
+            4594,
+            "right",
+            "C05",
+            "C14",
+            162.768,
+            4598
+          ],
+          [
+            18791,
+            4973,
+            "around",
+            "C05",
+            "C17",
+            160.33,
+            4979
+          ],
+          [
+            9839,
+            5858,
+            "right",
+            "C05",
+            "C14",
+            159.638,
+            5863
+          ],
+          [
+            18791,
+            645,
+            "left",
+            "C03",
+            "C11",
+            158.596,
+            658
+          ],
+          [
+            18791,
+            4979,
+            "right",
+            "C17",
+            "C14",
+            154.03,
+            4980
+          ]
+        ],
+        "floor": [
+          [
+            1549,
+            12,
+            "sideL",
+            "A1",
+            "B22",
+            0,
+            20
+          ],
+          [
+            1549,
+            25,
+            "right",
+            "B22",
+            "B12",
+            0,
+            35
+          ],
+          [
+            1549,
+            45,
+            "run",
+            "B12",
+            "C05",
+            0,
+            57
+          ],
+          [
+            1549,
+            140,
+            "walk",
+            "C05",
+            "C04",
+            0,
+            161
+          ],
+          [
+            1549,
+            229,
+            "around",
+            "C04",
+            "B15",
+            0,
+            232
+          ],
+          [
+            1549,
+            300,
+            "walk",
+            "B15",
+            "B3",
+            0,
+            310
+          ]
+        ],
+        "height": [
+          [
+            1549,
+            3057,
+            "sideL",
+            "C01",
+            "C02",
+            80.617,
+            3091
+          ],
+          [
+            9839,
+            5356,
+            "sideL",
+            "C27",
+            "C02",
+            80.573,
+            5389
+          ],
+          [
+            1549,
+            8390,
+            "back",
+            "C05",
+            "C02",
+            71.164,
+            8427
+          ],
+          [
+            9839,
+            1988,
+            "stop",
+            "B8",
+            "B2",
+            67.539,
+            1989
+          ],
+          [
+            128257,
+            1438,
+            "sideL",
+            "C02",
+            "C02",
+            67.212,
+            1475
+          ],
+          [
+            41711,
+            4853,
+            "stop",
+            "B23",
+            "B2",
+            65.575,
+            4854
+          ]
+        ],
+        "slide": [
+          [
+            8113,
+            4952,
+            "run",
+            "B22",
+            "C05",
+            67.857,
+            4958
+          ],
+          [
+            9839,
+            8138,
+            "walk",
+            "B23",
+            "B3",
+            59.997,
+            8144
+          ],
+          [
+            128257,
+            8654,
+            "run",
+            "B22",
+            "C05",
+            59.976,
+            8661
+          ],
+          [
+            41711,
+            9798,
+            "run",
+            "B22",
+            "C05",
+            58.512,
+            9804
+          ],
+          [
+            39797,
+            8344,
+            "walk",
+            "B22",
+            "B3",
+            57.678,
+            8351
+          ],
+          [
+            18791,
+            6464,
+            "walk",
+            "B22",
+            "B3",
+            51.772,
+            6471
+          ]
+        ],
+        "drift": [
+          [
+            128257,
+            7010,
+            "crouch",
+            "C05",
+            "C26",
+            181.293,
+            7018
+          ],
+          [
+            8113,
+            6753,
+            "crouch",
+            "C14",
+            "C26",
+            179.392,
+            6764
+          ],
+          [
+            128257,
+            7018,
+            "back",
+            "C26",
+            "B25",
+            177.2,
+            7019
+          ],
+          [
+            128257,
+            1823,
+            "around",
+            "C05",
+            "C17",
+            133.099,
+            1837
+          ],
+          [
+            1549,
+            6495,
+            "around",
+            "C05",
+            "C17",
+            129.449,
+            6511
+          ],
+          [
+            39797,
+            4798,
+            "around",
+            "C27",
+            "C17",
+            128.39,
+            4816
+          ]
+        ],
+        "touch": [
+          [
+            9839,
+            2127,
+            "right",
+            "B24",
+            "B12",
+            82.353,
+            2130
+          ],
+          [
+            9839,
+            735,
+            "right",
+            "B22",
+            "B12",
+            71.75,
+            739
+          ],
+          [
+            8113,
+            4952,
+            "run",
+            "B22",
+            "C05",
+            67.857,
+            4958
+          ],
+          [
+            9839,
+            8138,
+            "walk",
+            "B23",
+            "B3",
+            59.997,
+            8144
+          ],
+          [
+            128257,
+            8654,
+            "run",
+            "B22",
+            "C05",
+            59.976,
+            8661
+          ],
+          [
+            6517,
+            184,
+            "right",
+            "C05",
+            "C14",
+            59.846,
+            187
+          ]
+        ],
+        "clearance": [
+          [
+            41711,
+            9631,
+            "run",
+            "C04",
+            "C03",
+            252.875,
+            9638
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            243.086,
+            9042
+          ],
+          [
+            41711,
+            6300,
+            "run",
+            "C04",
+            "C03",
+            196.587,
+            6301
+          ],
+          [
+            18791,
+            8204,
+            "run",
+            "C02",
+            "C03",
+            177.79,
+            8206
+          ],
+          [
+            8113,
+            7259,
+            "stop",
+            "C03",
+            "C02",
+            158.409,
+            7260
+          ],
+          [
+            8113,
+            3089,
+            "left",
+            "C04",
+            "C11",
+            145.427,
+            3092
+          ]
+        ],
+        "release": [
+          [
+            1549,
+            1984,
+            "sideL",
+            "B23",
+            "B22",
+            50.852,
+            1987
+          ],
+          [
+            128257,
+            10067,
+            "stop",
+            "B22",
+            "B2",
+            48.735,
+            10077
+          ],
+          [
+            1549,
+            1633,
+            "stop",
+            "B22",
+            "B2",
+            45.457,
+            1643
+          ],
+          [
+            128257,
+            7718,
+            "stop",
+            "B22",
+            "B2",
+            43.017,
+            7721
+          ],
+          [
+            6517,
+            1233,
+            "stop",
+            "B23",
+            "B2",
+            42.773,
+            1236
+          ],
+          [
+            18791,
+            6978,
+            "sideL",
+            "B23",
+            "B22",
+            42.439,
+            6981
+          ]
+        ]
+      }
+    },
+    "sustain": {
+      "count": 1440,
+      "opposed": 0,
+      "opposite": [],
+      "superseded": 7,
+      "bridges": 248,
+      "completed": 189,
+      "stats": {
+        "hip": [
+          5.895,
+          11.974,
+          16.694,
+          25.343
+        ],
+        "bend": [
+          6.327,
+          14.583,
+          16.953,
+          20.293
+        ],
+        "snap": [
+          3.433,
+          9.37,
+          13.051,
+          18.986
+        ],
+        "hand": [
+          29.759,
+          126.807,
+          155.228,
+          191.687
+        ],
+        "ankle": [
+          43.909,
+          132.261,
+          145.426,
+          166.843
+        ],
+        "floor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "height": [
+          0,
+          15.529,
+          46.788,
+          69.041
+        ],
+        "slide": [
+          0,
+          16.422,
+          40.136,
+          58.652
+        ],
+        "drift": [
+          25.888,
+          67.366,
+          100.692,
+          181.293
+        ],
+        "touch": [
+          7.262,
+          40.32,
+          51.285,
+          164.206
+        ],
+        "clearance": [
+          3.114,
+          34.715,
+          91.598,
+          333.246
+        ],
+        "release": [
+          0,
+          7.157,
+          26.838,
+          53.629
+        ]
+      },
+      "worst": {
+        "hip": [
+          [
+            8113,
+            7503,
+            "run",
+            "C14",
+            "C03",
+            25.343,
+            7551
+          ],
+          [
+            128257,
+            9052,
+            "run",
+            "C02",
+            "C03",
+            25.343,
+            9099
+          ],
+          [
+            128257,
+            4330,
+            "sideR",
+            "C01",
+            "C02",
+            18.641,
+            4361
+          ],
+          [
+            128257,
+            3000,
+            "right",
+            "C02",
+            "C14",
+            18.072,
+            3002
+          ],
+          [
+            9839,
+            913,
+            "sideL",
+            "C14",
+            "C02",
+            17.996,
+            945
+          ],
+          [
+            39797,
+            244,
+            "sideL",
+            "C11",
+            "C02",
+            17.977,
+            279
+          ]
+        ],
+        "bend": [
+          [
+            8113,
+            4952,
+            "run",
+            "B22",
+            "B22",
+            20.293,
+            4977
+          ],
+          [
+            41711,
+            9420,
+            "left",
+            "A1",
+            "B9",
+            20.174,
+            9422
+          ],
+          [
+            41711,
+            10204,
+            "stop",
+            "C01",
+            "C02",
+            20.016,
+            10212
+          ],
+          [
+            6517,
+            3068,
+            "sideR",
+            "C01",
+            "C02",
+            19.577,
+            3074
+          ],
+          [
+            18791,
+            4894,
+            "run",
+            "B22",
+            "B22",
+            19.169,
+            4910
+          ],
+          [
+            6517,
+            8026,
+            "sideR",
+            "C05",
+            "C02",
+            18.747,
+            8033
+          ]
+        ],
+        "snap": [
+          [
+            41711,
+            9420,
+            "left",
+            "A1",
+            "B9",
+            18.986,
+            9422
+          ],
+          [
+            6517,
+            184,
+            "right",
+            "C05",
+            "C14",
+            18.022,
+            187
+          ],
+          [
+            18791,
+            7092,
+            "right",
+            "C27",
+            "C14",
+            16.565,
+            7094
+          ],
+          [
+            8113,
+            5183,
+            "crouch",
+            "C05",
+            "C26",
+            15.49,
+            5186
+          ],
+          [
+            6517,
+            7097,
+            "walk",
+            "B22",
+            "B22",
+            15.222,
+            7119
+          ],
+          [
+            9839,
+            5858,
+            "right",
+            "C05",
+            "C14",
+            15.216,
+            5860
+          ]
+        ],
+        "hand": [
+          [
+            128257,
+            9052,
+            "run",
+            "C02",
+            "C03",
+            191.687,
+            9056
+          ],
+          [
+            8113,
+            8946,
+            "run",
+            "C02",
+            "C03",
+            170.407,
+            8953
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            167.66,
+            9044
+          ],
+          [
+            1549,
+            8552,
+            "run",
+            "B24",
+            "C27",
+            165.128,
+            8600
+          ],
+          [
+            18791,
+            7822,
+            "run",
+            "B24",
+            "C27",
+            165.127,
+            7870
+          ],
+          [
+            39797,
+            2725,
+            "run",
+            "B24",
+            "C27",
+            165.125,
+            2774
+          ]
+        ],
+        "ankle": [
+          [
+            8113,
+            7151,
+            "right",
+            "C01",
+            "C14",
+            166.843,
+            7162
+          ],
+          [
+            39797,
+            4594,
+            "right",
+            "C05",
+            "C14",
+            162.769,
+            4598
+          ],
+          [
+            9839,
+            5858,
+            "right",
+            "C05",
+            "C14",
+            159.637,
+            5863
+          ],
+          [
+            18791,
+            645,
+            "left",
+            "C03",
+            "C11",
+            158.596,
+            658
+          ],
+          [
+            6517,
+            2086,
+            "crouch",
+            "C05",
+            "C26",
+            154.297,
+            2095
+          ],
+          [
+            18791,
+            7092,
+            "right",
+            "C27",
+            "C14",
+            152.619,
+            7097
+          ]
+        ],
+        "floor": [
+          [
+            1549,
+            12,
+            "sideL",
+            "A1",
+            "B22",
+            0,
+            20
+          ],
+          [
+            1549,
+            25,
+            "right",
+            "B22",
+            "B12",
+            0,
+            35
+          ],
+          [
+            1549,
+            45,
+            "run",
+            "B12",
+            "C05",
+            0,
+            57
+          ],
+          [
+            1549,
+            140,
+            "walk",
+            "C05",
+            "C04",
+            0,
+            161
+          ],
+          [
+            1549,
+            229,
+            "around",
+            "C04",
+            "B15",
+            0,
+            232
+          ],
+          [
+            1549,
+            300,
+            "walk",
+            "B15",
+            "B3",
+            0,
+            310
+          ]
+        ],
+        "height": [
+          [
+            128257,
+            800,
+            "sideL",
+            "B23",
+            "B23",
+            69.041,
+            824
+          ],
+          [
+            9839,
+            1988,
+            "stop",
+            "B8",
+            "B2",
+            67.539,
+            1989
+          ],
+          [
+            41711,
+            7985,
+            "stop",
+            "B12",
+            "B2",
+            64.834,
+            7986
+          ],
+          [
+            39797,
+            3883,
+            "stop",
+            "B12",
+            "B2",
+            64.632,
+            3884
+          ],
+          [
+            9839,
+            2874,
+            "sideL",
+            "B23",
+            "B23",
+            63.695,
+            2898
+          ],
+          [
+            1549,
+            8464,
+            "walk",
+            "B4",
+            "B8",
+            58.71,
+            8465
+          ]
+        ],
+        "slide": [
+          [
+            1549,
+            1254,
+            "run",
+            "B22",
+            "B22",
+            58.652,
+            1283
+          ],
+          [
+            128257,
+            8654,
+            "run",
+            "B22",
+            "B22",
+            57.592,
+            8684
+          ],
+          [
+            128257,
+            800,
+            "sideL",
+            "B23",
+            "B23",
+            53.629,
+            826
+          ],
+          [
+            9839,
+            455,
+            "walk",
+            "B23",
+            "B23",
+            51.432,
+            485
+          ],
+          [
+            39797,
+            6437,
+            "run",
+            "B22",
+            "B22",
+            51.097,
+            6468
+          ],
+          [
+            1549,
+            352,
+            "walk",
+            "B22",
+            "B22",
+            50.407,
+            381
+          ]
+        ],
+        "drift": [
+          [
+            128257,
+            7010,
+            "crouch",
+            "C05",
+            "C26",
+            181.293,
+            7018
+          ],
+          [
+            8113,
+            6753,
+            "crouch",
+            "C14",
+            "C26",
+            179.391,
+            6764
+          ],
+          [
+            6517,
+            2086,
+            "crouch",
+            "C05",
+            "C26",
+            176.148,
+            2098
+          ],
+          [
+            128257,
+            7018,
+            "back",
+            "C26",
+            "C02",
+            164.206,
+            7019
+          ],
+          [
+            128257,
+            1823,
+            "around",
+            "C05",
+            "C17",
+            133.099,
+            1837
+          ],
+          [
+            1549,
+            6495,
+            "around",
+            "C05",
+            "C17",
+            129.451,
+            6511
+          ]
+        ],
+        "touch": [
+          [
+            128257,
+            7018,
+            "back",
+            "C26",
+            "C02",
+            164.206,
+            7019
+          ],
+          [
+            9839,
+            2127,
+            "right",
+            "B24",
+            "B12",
+            82.354,
+            2130
+          ],
+          [
+            9839,
+            735,
+            "right",
+            "B22",
+            "B12",
+            71.75,
+            739
+          ],
+          [
+            6517,
+            184,
+            "right",
+            "C05",
+            "C14",
+            59.846,
+            187
+          ],
+          [
+            1549,
+            1254,
+            "run",
+            "B22",
+            "B22",
+            58.652,
+            1283
+          ],
+          [
+            128257,
+            8654,
+            "run",
+            "B22",
+            "B22",
+            57.592,
+            8684
+          ]
+        ],
+        "clearance": [
+          [
+            39797,
+            5824,
+            "run",
+            "C02",
+            "C03",
+            333.246,
+            5830
+          ],
+          [
+            8113,
+            7503,
+            "run",
+            "C14",
+            "C03",
+            306.895,
+            7504
+          ],
+          [
+            41711,
+            9631,
+            "run",
+            "C04",
+            "C03",
+            252.875,
+            9638
+          ],
+          [
+            39797,
+            9035,
+            "run",
+            "C17",
+            "C03",
+            243.086,
+            9042
+          ],
+          [
+            41711,
+            6300,
+            "run",
+            "C04",
+            "C03",
+            222.564,
+            6301
+          ],
+          [
+            18791,
+            8204,
+            "run",
+            "C02",
+            "C03",
+            177.79,
+            8206
+          ]
+        ],
+        "release": [
+          [
+            128257,
+            800,
+            "sideL",
+            "B23",
+            "B23",
+            53.629,
+            826
+          ],
+          [
+            9839,
+            2874,
+            "sideL",
+            "B23",
+            "B23",
+            48.699,
+            2900
+          ],
+          [
+            8113,
+            1160,
+            "sideR",
+            "B22",
+            "B22",
+            42.525,
+            1186
+          ],
+          [
+            128257,
+            2986,
+            "sideR",
+            "C05",
+            "C02",
+            40.136,
+            2998
+          ],
+          [
+            128257,
+            7818,
+            "sideR",
+            "B22",
+            "B22",
+            39.574,
+            7844
+          ],
+          [
+            41711,
+            3621,
+            "stop",
+            "B12",
+            "B2",
+            38.621,
+            3626
+          ]
+        ]
+      }
+    }
+  },
+  "basis": "Each request contributes its peak in [1,60] frames, truncated at next command. p50 / p95 / p99 / max. Foot probes, SI converted to mm, kneeflex degrees. Overrides and opposed supports counted separately."
+}

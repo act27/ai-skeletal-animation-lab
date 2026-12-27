@@ -1,0 +1,30 @@
+{
+  "name": "ai-skeletal-animation-lab",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.js",
+    "test": "node tools/smoke-test.js",
+    "test:gait": "node tools/test.js",
+    "test:live": "node tools/live-qa.js 公开版",
+    "test:pages": "node tools/pages-test.js"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304",
+    "esbuild": "^0.28.2",
+    "gifenc": "^1.0.3",
+    "jpeg-js": "^0.4.4",
+    "mp4-muxer": "^5.2.2",
+    "prettier": "^3.10.3",
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "gltf-validator": "2.0.0-dev.3.10"
+  }
+}
